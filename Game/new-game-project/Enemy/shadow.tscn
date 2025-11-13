@@ -1,0 +1,43 @@
+[gd_scene load_steps=7 format=3 uid="uid://dkdjvi8ifabih"]
+
+[ext_resource type="Texture2D" uid="uid://kru3m8eoi16i" path="res://Enemy/Soul.png" id="1_rs3c1"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_kcac4"]
+atlas = ExtResource("1_rs3c1")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_s3pwj"]
+atlas = ExtResource("1_rs3c1")
+region = Rect2(0, 48, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_014n7"]
+atlas = ExtResource("1_rs3c1")
+region = Rect2(0, 80, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vb7rd"]
+atlas = ExtResource("1_rs3c1")
+region = Rect2(0, 112, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_01aa4"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_kcac4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_s3pwj")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_014n7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vb7rd")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Node2D" type="AnimatedSprite2D"]
+sprite_frames = SubResource("SpriteFrames_01aa4")
+frame_progress = 0.501037
